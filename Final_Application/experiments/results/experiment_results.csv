@@ -1,0 +1,4 @@
+algorithm,task_count,makespan,resource_utilization,throughput,avg_turnaround_time,avg_waiting_time,algorithm_overhead_sec
+FCFS,150,2730.0,37.93,0.0549,346.452,277.4131,0.000266
+SJF,150,2727.5,44.35,0.055,245.0,164.3644,0.000376
+EFT,150,701.85,91.06,0.2137,338.4217,295.8126,0.000445
